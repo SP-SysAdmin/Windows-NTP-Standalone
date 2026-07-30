@@ -3,7 +3,7 @@
 But de la commande
 ------------------
 
-Ce dépôt contient des scripts (PowerShell et batch) pour configurer le service Windows Time (`w32time`) en mode manuel et forcer la synchronisation avec des serveurs NTP/contrôleurs de domaine. L'objectif principal est de définir une liste de pairs NTP, forcer la mise à jour de la configuration et vérifier l'état de la synchronisation.
+Ce dépôt contient un script PowerShell pour configurer le service Windows Time (`w32time`) en mode manuel et forcer la synchronisation avec des serveurs NTP ou des contrôleurs de domaine. L'objectif principal est de définir une liste de pairs NTP, appliquer la configuration et vérifier l'état de la synchronisation.
 
 Usage
 -----

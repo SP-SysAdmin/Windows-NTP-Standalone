@@ -1,0 +1,1 @@
+w32tm /config /manualpeerlist:"domaincontroller1.domain.tld,0x8 domaincontroller2.domain.tld,0x8" /syncfromflags:manual /update
